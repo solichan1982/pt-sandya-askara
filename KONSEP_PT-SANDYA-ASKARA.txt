@@ -1,0 +1,52 @@
+KONSEP WEBSITE PT SANDYA ASKARA
+STATUS: DISETUJUI PENGEMBANG
+TANGGAL PERSETUJUAN: 28 DESEMBER 2026
+
+ACUAN DESAIN
+Website Arista Multi Sanjaya:
+https://solichan1982.github.io/Arista-Multi-Sanjaya/
+
+REPOSITORY
+https://github.com/solichan1982/pt-sandya-askara
+Branch: main
+
+IDENTITAS
+Nama perusahaan: PT Sandya Askara
+Bidang usaha yang telah dikonfirmasi: Konstruksi
+Logo: menggunakan logo resmi PT Sandya Askara yang diberikan Pengembang.
+Jangan menggunakan identitas, profil, alamat, legalitas, atau portofolio milik Arista Multi Sanjaya.
+
+ARAH DESAIN
+Mengikuti gaya visual dan pola penyajian website Arista Multi Sanjaya sebagai acuan utama.
+Tampilan desktop full-width, memanfaatkan ruang kiri, tengah, dan kanan.
+Navigasi utama di sisi kiri, informasi tambahan di sisi kanan, dan konten halaman di tengah.
+Navigasi kiri dan kanan tetap terlihat ketika halaman digulir pada desktop.
+Tampilan responsif untuk tablet dan ponsel.
+Gaya profesional, modern, elegan, dan konsisten dengan logo PT Sandya Askara.
+Halaman dan submenu dapat dikembangkan atau ditambahkan kemudian.
+
+STRUKTUR HALAMAN
+1. Beranda
+2. Tentang Kami
+3. Layanan
+4. Proyek Kami
+5. Keunggulan
+6. Profil Perusahaan
+7. Legalitas Perusahaan
+8. Berita dan Artikel
+9. Karier
+10. Kontak Kami
+
+BATASAN KONTEN
+Hanya bidang konstruksi yang telah dikonfirmasi.
+Rincian subbidang layanan, profil, visi-misi, alamat, kontak, legalitas, sertifikasi, dan daftar proyek menunggu data resmi dari Pengembang.
+Jangan mengarang data perusahaan.
+Jangan memakai foto stok seolah-olah merupakan dokumentasi proyek PT Sandya Askara.
+Logo monogram sementara bukan pengganti logo resmi.
+Informasi contoh harus diberi keterangan dan tidak boleh ditampilkan sebagai fakta perusahaan.
+
+STATUS PENGEMBANGAN
+Konsep disetujui untuk dilanjutkan.
+Identitas teks website telah diarahkan ke bidang konstruksi.
+Penyempurnaan navigasi desktop dan status halaman aktif sedang dilakukan.
+Logo resmi dan dokumentasi proyek masih perlu dipasang setelah aset resmi tersedia.
