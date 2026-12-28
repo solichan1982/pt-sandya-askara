@@ -30,3 +30,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--gold);outline-offse
 .work-bottom p{font-size:9px;letter-spacing:1.8px;color:#8b7854;margin:8px 0 0}
 @media(max-width:1050px){.work-gallery{grid-template-columns:repeat(2,minmax(0,1fr))}.work-card img{height:230px}}
 @media(max-width:520px){.work-gallery{grid-template-columns:1fr;gap:16px}.work-card img{height:250px}.work-gallery-wrap{padding-top:55px}}
+
+
+/* Kartu kontak WhatsApp */
+.contact-cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;max-width:760px;margin:38px 0 30px}.contact-card{display:flex;flex-direction:column;align-items:flex-start;gap:12px;padding:28px;background:var(--cream);border:1px solid var(--line);transition:transform .2s,box-shadow .2s}.contact-card:hover{transform:translateY(-4px);box-shadow:0 14px 30px #1b2a4012}.contact-label{font-size:9px;letter-spacing:1.8px;color:#9b8359;font-weight:700}.contact-card strong{font:clamp(20px,2.4vw,27px) var(--serif);color:var(--navy)}.contact-action{font-size:11px;font-weight:700;color:#8c7144;margin-top:5px}@media(max-width:600px){.contact-cards{grid-template-columns:1fr}.contact-card{padding:23px}}
