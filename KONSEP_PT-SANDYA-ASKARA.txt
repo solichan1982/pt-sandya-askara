@@ -50,3 +50,23 @@ Konsep disetujui untuk dilanjutkan.
 Identitas teks website telah diarahkan ke bidang konstruksi.
 Penyempurnaan navigasi desktop dan status halaman aktif sedang dilakukan.
 Logo resmi dan dokumentasi proyek masih perlu dipasang setelah aset resmi tersedia.
+
+BAGIAN BERANDA — MEREK MATERIAL
+Status: DISETUJUI PENGEMBANG
+Judul bagian: BRANDS & MATERIALS WE USE
+Penempatan: Beranda, setelah bagian Layanan dan sebelum Portofolio.
+Tampilan: Barisan identitas merek bergerak horizontal secara terus-menerus, dengan gerakan halus. Tetap responsif pada desktop dan ponsel.
+Penyajian: Gunakan logo/identitas visual masing-masing merek, ukuran tampilan seragam, dan latar yang bersih serta elegan.
+Keterangan: Bagian ini menunjukkan merek dagang/material yang digunakan, bukan pernyataan bahwa PT Sandya Askara merupakan mitra resmi, distributor, atau pemegang lisensi merek tersebut.
+Daftar awal merek:
+- Platinum
+- Mulia
+- Jotun
+- Semen
+- Mowilex
+- Lem Rajawali
+- HPL TACO
+- Krakatau Steel
+- Semen Tiga Roda
+- Semen SG
+Daftar dapat ditambah kemudian sesuai merek yang benar-benar digunakan. Jangan menambah merek lain tanpa konfirmasi Pengembang.
