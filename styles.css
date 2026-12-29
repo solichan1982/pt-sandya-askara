@@ -46,3 +46,29 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--gold);outline-offse
 .page-note strong{display:block;color:var(--navy);font:20px var(--serif);margin-bottom:9px}
 .page-note p{margin:0;color:#707985;font-size:12px;line-height:1.9;letter-spacing:0}
 @media(max-width:650px){.detail-grid{grid-template-columns:1fr;gap:14px}.detail-card{padding:23px 20px}.page-note{padding:22px}}
+
+
+/* Barisan merek material di halaman Beranda */
+.brands-section{overflow:hidden;background:#fbfaf7;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.brands-heading{display:flex;justify-content:space-between;align-items:end;gap:28px;margin-bottom:38px}
+.brands-heading h2{font:clamp(30px,3.2vw,44px)/1.2 var(--serif);font-weight:500;color:var(--navy);margin:0}
+.brands-heading h2 em{color:#a88a55;font-weight:500}
+.brands-heading>p{max-width:280px;margin:0 0 4px;color:var(--muted);font-size:11px;line-height:1.8}
+.brand-marquee{display:flex;overflow:hidden;gap:0;mask-image:linear-gradient(90deg,transparent,#000 5%,#000 95%,transparent)}
+.brand-track{display:flex;flex:0 0 auto;align-items:center;gap:22px;min-width:100%;padding:8px 11px;animation:brand-marquee 38s linear infinite}
+.brand-marquee:hover .brand-track{animation-play-state:paused}
+.brand-wordmark{display:flex;align-items:center;justify-content:center;flex:0 0 176px;height:82px;padding:12px 16px;background:#fff;border:1px solid #e9e4da;color:#24334a;font-family:Arial,sans-serif;font-size:17px;font-weight:800;letter-spacing:1px;text-align:center;white-space:nowrap;box-shadow:0 5px 18px #1b2a4008}
+.wordmark-platinum{font-size:16px;letter-spacing:2px;color:#9b7a43}
+.wordmark-mulia{font-family:Georgia,serif;font-size:23px;letter-spacing:2px;color:#243e64}
+.wordmark-jotun{font-size:22px;letter-spacing:2px;color:#153b73}
+.wordmark-mowilex{font-size:18px;letter-spacing:1px;color:#176b58}
+.wordmark-rajawali{font-size:13px;letter-spacing:1px;color:#a52d32}
+.wordmark-taco{font-size:27px;letter-spacing:3px;color:#1e2e4a}
+.wordmark-krakatau{font-size:13px;letter-spacing:1px;color:#254b70}
+.wordmark-tigaroda{font-size:13px;letter-spacing:1px;color:#193e75}
+.wordmark-sg{font-size:21px;letter-spacing:2px;color:#394c5d}
+.wordmark-semen{font-size:18px;letter-spacing:2px;color:#5e6874}
+@keyframes brand-marquee{from{transform:translateX(0)}to{transform:translateX(-100%)}}
+.brands-disclaimer{margin:22px 0 0;color:#89919b;font-size:9px;line-height:1.7;letter-spacing:.2px}
+@media(max-width:700px){.brands-heading{align-items:flex-start;flex-direction:column}.brand-track{gap:14px;animation-duration:30s}.brand-wordmark{flex-basis:148px;height:70px;font-size:14px}.wordmark-mulia{font-size:20px}.wordmark-jotun{font-size:19px}.wordmark-taco{font-size:24px}.wordmark-rajawali,.wordmark-krakatau,.wordmark-tigaroda{font-size:11px}}
+@media(prefers-reduced-motion:reduce){.brand-track{animation:none}.brand-track[aria-hidden="true"]{display:none}}
